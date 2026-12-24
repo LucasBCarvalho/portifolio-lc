@@ -109,10 +109,11 @@ export class HeroScene {
       const css = getComputedStyle(document.documentElement);
       const a = new THREE.Color(css.getPropertyValue('--accent-a').trim() || '#2196f3');
       const b = new THREE.Color(css.getPropertyValue('--accent-b').trim() || '#7c83ff');
+      const gold = new THREE.Color(css.getPropertyValue('--gold').trim() || '#d6b26e');
       const light = document.documentElement.dataset['theme'] === 'light';
       wireMat.color.copy(a);
-      dotMat.color.copy(b);
-      (core.material as InstanceType<typeof THREE.LineBasicMaterial>).color.copy(b);
+      dotMat.color.copy(gold);
+      (core.material as InstanceType<typeof THREE.LineBasicMaterial>).color.copy(gold);
       dustMat.color.copy(a).lerp(b, 0.5);
       wireMat.opacity = light ? 0.4 : 0.55;
       dustMat.opacity = light ? 0.45 : 0.6;
