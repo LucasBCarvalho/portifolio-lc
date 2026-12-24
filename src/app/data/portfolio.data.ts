@@ -329,7 +329,6 @@ export const PROJECTS: Project[] = [
     stack: ['React', 'JavaScript'],
     categories: ['outros'],
     repo: `${GH}/projeto-costs`,
-    demo: 'https://projeto-costs-beta.vercel.app',
     media: { src: 'projects/costs.webp' },
   },
 ];
