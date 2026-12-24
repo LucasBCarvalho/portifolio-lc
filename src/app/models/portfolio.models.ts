@@ -49,6 +49,16 @@ export interface SkillGroup {
 
 export type ProjectCategory = 'profissional' | 'angular' | 'php' | 'ia' | 'outros';
 
+/** Print, GIF ou vídeo curto exibido no topo do card do projeto. */
+export interface ProjectMedia {
+  /** Caminho dentro de public/, ex.: 'projects/costs.webp' ou 'projects/demo.mp4'. */
+  src: string;
+  /** 'image' serve para PNG/JPG/WebP e GIF; 'video' para MP4/WebM curtos (tocam sem som, em loop). */
+  type?: 'image' | 'video';
+  /** Imagem mostrada antes do vídeo carregar (opcional). */
+  poster?: string;
+}
+
 export interface Project {
   title: string;
   description: string;
@@ -58,6 +68,7 @@ export interface Project {
   demo?: string;
   featured?: boolean;
   private?: boolean;
+  media?: ProjectMedia;
 }
 
 export interface GithubRepo {

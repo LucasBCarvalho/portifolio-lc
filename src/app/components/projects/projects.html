@@ -23,7 +23,36 @@
 
     <div class="grid">
       @for (project of visible(); track project.repo ?? project.title) {
-        <article class="card project" [class.featured]="project.featured">
+        <article
+          class="card project"
+          [class.featured]="project.featured"
+          [class.has-media]="project.media"
+        >
+          @if (project.media; as media) {
+            <div class="media">
+              @if (media.type === 'video') {
+                <video
+                  [src]="media.src"
+                  [poster]="media.poster ?? ''"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                  [attr.aria-label]="t.previewOf + ' ' + project.title"
+                ></video>
+              } @else {
+                <img
+                  [src]="media.src"
+                  [alt]="t.previewOf + ' ' + project.title"
+                  width="960"
+                  height="608"
+                  loading="lazy"
+                  decoding="async"
+                />
+              }
+            </div>
+          }
           <header>
             <span class="folder" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="26" height="26">

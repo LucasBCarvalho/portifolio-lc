@@ -257,6 +257,7 @@ export const PROJECTS: Project[] = [
     categories: ['outros'],
     repo: `${GH}/villa-da-maturidade`,
     demo: 'https://villa-da-maturidade.vercel.app',
+    media: { src: 'projects/villa.webp' },
   },
   {
     title: 'CRUD PHP',
@@ -289,6 +290,7 @@ export const PROJECTS: Project[] = [
     categories: ['outros'],
     repo: `${GH}/EpiResolve-Escolhas-Informadas-para-uma-Saude-Melhor`,
     demo: 'https://projeto-landing-page-epi-resolve.vercel.app',
+    media: { src: 'projects/epiresolve.webp' },
   },
   {
     title: 'Analisador de Sintomas',
@@ -297,6 +299,7 @@ export const PROJECTS: Project[] = [
     categories: ['outros'],
     repo: `${GH}/analisador-de-sintomas`,
     demo: 'https://analisador-de-sintomas.vercel.app',
+    media: { src: 'projects/analisador.webp' },
   },
   {
     title: 'Projeto Costs',
@@ -305,6 +308,7 @@ export const PROJECTS: Project[] = [
     categories: ['outros'],
     repo: `${GH}/projeto-costs`,
     demo: 'https://projeto-costs-beta.vercel.app',
+    media: { src: 'projects/costs.webp' },
   },
 ];
 
