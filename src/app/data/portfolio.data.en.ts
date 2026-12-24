@@ -213,9 +213,6 @@ const PROJECT_TRANSLATIONS: Record<string, Partial<Project>> = {
     description:
       'To-do list app built with Angular and Bootstrap, consuming a custom API for CRUD operations.',
   },
-  'Villa da Maturidade': {
-    description: 'Web application built with Next.js and TypeScript, deployed on Vercel.',
-  },
   'CRUD PHP': {
     description:
       'Full CRUD application with PHP and MySQL showcasing server-side data handling and business logic.',

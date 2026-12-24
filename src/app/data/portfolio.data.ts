@@ -251,15 +251,6 @@ export const PROJECTS: Project[] = [
     repo: `${GH}/to-do-list-angular`,
   },
   {
-    title: 'Villa da Maturidade',
-    description: 'Aplicação web em Next.js e TypeScript publicada na Vercel.',
-    stack: ['Next.js', 'React', 'TypeScript'],
-    categories: ['outros'],
-    repo: `${GH}/villa-da-maturidade`,
-    demo: 'https://villa-da-maturidade.vercel.app',
-    media: { src: 'projects/villa.webp' },
-  },
-  {
     title: 'CRUD PHP',
     description:
       'Aplicação CRUD completa com PHP e MySQL demonstrando manipulação de dados e lógica de negócio no servidor.',
