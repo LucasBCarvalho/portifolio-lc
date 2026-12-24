@@ -1,4 +1,4 @@
-import { DatePipe } from '@angular/common';
+import { DatePipe, NgTemplateOutlet } from '@angular/common';
 import { Component, computed, inject, signal } from '@angular/core';
 import { PROFILE } from '../../data/portfolio.data';
 import { RevealDirective } from '../../directives/reveal.directive';
@@ -12,7 +12,7 @@ const INITIAL_VISIBLE = 9;
 
 @Component({
   selector: 'app-projects',
-  imports: [RevealDirective, DatePipe],
+  imports: [RevealDirective, DatePipe, NgTemplateOutlet],
   templateUrl: './projects.html',
   styleUrl: './projects.scss',
 })

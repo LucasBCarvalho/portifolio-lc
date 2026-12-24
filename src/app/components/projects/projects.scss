@@ -65,6 +65,7 @@
   }
 
   .media {
+    display: block;
     margin: -26px -26px 20px;
     aspect-ratio: 960 / 608;
     overflow: hidden;
@@ -155,6 +156,25 @@
   display: flex;
   align-items: center;
   gap: 6px;
+
+  a.demo-link {
+    width: auto;
+    gap: 6px;
+    padding: 0 12px;
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid color-mix(in srgb, var(--accent-b) 45%, transparent);
+    border-radius: 999px;
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-weight: 600;
+
+    &:hover {
+      color: #fff;
+      background: var(--gradient);
+      border-color: transparent;
+    }
+  }
 
   a {
     width: 34px;
