@@ -198,6 +198,7 @@ export const PROJECTS: Project[] = [
     categories: ['angular'],
     featured: true,
     private: true,
+    demo: 'https://vila-da-maturidade.vercel.app',
     media: { src: 'projects/villa-maturidade.webp' },
   },
   {
