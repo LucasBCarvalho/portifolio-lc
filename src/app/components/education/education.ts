@@ -70,7 +70,7 @@ import { LanguageService } from '../../services/language.service';
       font-family: var(--font-mono);
       font-size: 0.74rem;
       padding: 3px 10px;
-      border-radius: 999px;
+      border-radius: 2px;
       color: var(--accent-b);
       border: 1px solid color-mix(in srgb, var(--accent-b) 40%, transparent);
 

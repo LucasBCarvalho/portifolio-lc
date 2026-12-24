@@ -68,8 +68,9 @@ import { LanguageService } from '../../services/language.service';
       height: 40px;
       display: grid;
       place-items: center;
-      border-radius: 10px;
+      clip-path: polygon(11px 0, calc(100% - 11px) 0, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0 calc(100% - 11px), 0 11px);
       background: var(--gradient);
+      box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--gold) 70%, transparent);
       color: #fff;
       font-size: 1.1rem;
     }

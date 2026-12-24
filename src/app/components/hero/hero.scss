@@ -28,11 +28,21 @@
   align-items: center;
   gap: 8px;
   font-size: 0.85rem;
-  padding: 6px 14px;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--bg-elevated);
+  position: relative;
+  isolation: isolate;
+  padding: 6px 20px;
+  clip-path: polygon(10px 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 10px 100%, 0 50%);
+  background: color-mix(in srgb, var(--gold) 50%, transparent);
   color: var(--text-muted);
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 1.2px;
+    z-index: -1;
+    clip-path: polygon(10px 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 10px 100%, 0 50%);
+    background: var(--bg-elevated);
+  }
 
   .dot {
     width: 8px;
@@ -99,21 +109,32 @@ h1 {
   margin-top: 32px;
 
   a {
+    --frame: color-mix(in srgb, var(--gold) 50%, transparent);
+    position: relative;
+    isolation: isolate;
     width: 42px;
     height: 42px;
     display: grid;
     place-items: center;
-    border-radius: 50%;
-    border: 1px solid var(--border);
+    clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+    background: var(--frame);
     color: var(--text-muted);
     transition:
       color 0.2s,
-      border-color 0.2s,
       transform 0.2s;
 
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 1.5px;
+      z-index: -1;
+      clip-path: polygon(11.4px 0, calc(100% - 11.4px) 0, 100% 11.4px, 100% calc(100% - 11.4px), calc(100% - 11.4px) 100%, 11.4px 100%, 0 calc(100% - 11.4px), 0 11.4px);
+      background: var(--bg);
+    }
+
     &:hover {
+      --frame: var(--gold);
       color: var(--text);
-      border-color: var(--accent-b);
       transform: translateY(-2px);
     }
   }
