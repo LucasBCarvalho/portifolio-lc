@@ -93,12 +93,12 @@
     }
 
     &.ng-invalid.ng-touched {
-      border-color: var(--accent-a);
+      border-color: var(--danger);
     }
   }
 
   .error {
-    color: var(--accent);
+    color: var(--danger);
     font-size: 0.8rem;
   }
 
@@ -140,8 +140,8 @@
   }
 
   &.error {
-    color: var(--accent);
-    background: color-mix(in srgb, var(--accent) 10%, transparent);
+    color: var(--danger);
+    background: color-mix(in srgb, var(--danger) 10%, transparent);
 
     a {
       text-decoration: underline;

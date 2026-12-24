@@ -8,15 +8,16 @@
   --border: #232b3d;
   --text: #e7eaf2;
   --text-muted: #9aa3b8;
-  --accent-a: #ff4d6d; /* Angular */
-  --accent-b: #8b93ff; /* PHP */
-  --accent: #ff6b85;
+  --accent-a: #2196f3; /* azul */
+  --accent-b: #7c83ff; /* azul-violeta */
+  --accent: #5cc8ff;
+  --danger: #ff6b85;
   --success: #3ddc97;
   --gradient: linear-gradient(120deg, var(--accent-a), var(--accent-b));
   --shadow: 0 10px 40px -12px rgb(0 0 0 / 0.6);
   --glow:
-    radial-gradient(600px circle at 20% 10%, rgb(255 77 109 / 0.12), transparent 60%),
-    radial-gradient(700px circle at 85% 30%, rgb(139 147 255 / 0.12), transparent 60%);
+    radial-gradient(600px circle at 20% 10%, rgb(33 150 243 / 0.14), transparent 60%),
+    radial-gradient(700px circle at 85% 30%, rgb(124 131 255 / 0.12), transparent 60%);
 }
 
 [data-theme='light'] {
@@ -27,14 +28,15 @@
   --border: #e2e5ee;
   --text: #141824;
   --text-muted: #5b6478;
-  --accent-a: #dd0031;
-  --accent-b: #5b63d3;
-  --accent: #c8102e;
+  --accent-a: #0284c7;
+  --accent-b: #4f46e5;
+  --accent: #0369a1;
+  --danger: #c8102e;
   --success: #12945e;
   --shadow: 0 10px 30px -12px rgb(20 24 36 / 0.15);
   --glow:
-    radial-gradient(600px circle at 20% 10%, rgb(221 0 49 / 0.07), transparent 60%),
-    radial-gradient(700px circle at 85% 30%, rgb(91 99 211 / 0.08), transparent 60%);
+    radial-gradient(600px circle at 20% 10%, rgb(2 132 199 / 0.08), transparent 60%),
+    radial-gradient(700px circle at 85% 30%, rgb(79 70 229 / 0.08), transparent 60%);
 }
 
 :root {
