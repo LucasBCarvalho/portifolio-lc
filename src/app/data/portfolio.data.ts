@@ -173,7 +173,7 @@ export const PROJECTS: Project[] = [
   {
     title: 'Awaken',
     description:
-      'App mobile de hábitos e missões com progressão de RPG: XP, níveis, atributos, itens, baús e conquistas. Offline-first, com todo o progresso salvo no aparelho.',
+      'App mobile que transforma hábitos em missões de RPG. Cada missão concluída rende XP e ouro: o XP faz o jogador subir de nível e ganhar pontos de atributo, e o ouro compra itens ou recompensas da vida real que ele mesmo define. Tem missões diárias, semanais e mensais, uma biblioteca com 48 modelos prontos e funciona offline, com o progresso salvo no celular.',
     stack: ['Angular 21', 'Ionic', 'Capacitor', 'TypeScript', 'Signals'],
     categories: ['angular'],
     repo: `${GH}/awaken`,
@@ -183,7 +183,7 @@ export const PROJECTS: Project[] = [
   {
     title: 'DevFlix',
     description:
-      'Plataforma no estilo streaming para assistir aos meus cursos na ordem certa de estudo, com progresso por aula, retomada do vídeo e busca. Roda local ou na nuvem, de graça.',
+      'Site no estilo streaming que criei para assistir aos cursos que baixei na ordem certa de estudo. Um script em Python monta o catálogo a partir das pastas e ordena as aulas pela data de download, porque os nomes dos vídeos não têm numeração confiável. O player retoma o vídeo de onde parou e passa sozinho para a próxima aula. Na nuvem, o site e o login rodam no Cloudflare (Workers + D1) e as 1.400 aulas ficam num dataset privado do Hugging Face, tudo no plano gratuito.',
     stack: ['Angular 21', 'Node.js', 'Cloudflare Workers', 'D1', 'Python'],
     categories: ['angular'],
     featured: true,
@@ -193,7 +193,7 @@ export const PROJECTS: Project[] = [
   {
     title: 'Vila da Maturidade',
     description:
-      'Site de um residencial para idosos com painel administrativo para trocar tema sazonal, avisos, textos e contatos sem mexer no código, com atualização em tempo real.',
+      'Site do Residencial Vila da Maturidade, casa de longa permanência para idosos em Lauro de Freitas. Pelo painel administrativo dá para trocar o tema sazonal (Natal, Festa Junina, Outubro Rosa) e editar avisos, textos, serviços e contatos sem mexer no código, e a mudança aparece na hora para quem está com o site aberto, via Supabase. O site também tem o Guia do Cuidado, uma wiki para as famílias com busca e referências à norma da Anvisa sobre instituições para idosos.',
     stack: ['Angular 22', 'Angular Material', 'Tailwind', 'Supabase'],
     categories: ['angular'],
     featured: true,

@@ -215,15 +215,15 @@ const PROJECT_TRANSLATIONS: Record<string, Partial<Project>> = {
   },
   Awaken: {
     description:
-      'Mobile habit and quest app with RPG progression: XP, levels, attributes, items, chests and achievements. Offline-first, with all progress saved on the device.',
+      'Mobile app that turns habits into RPG quests. Each completed quest gives XP and gold: XP levels the player up and grants attribute points, and gold buys items or real-life rewards the player defines. It has daily, weekly and monthly quests, a library of 48 ready-made templates, and works offline, with progress saved on the phone.',
   },
   DevFlix: {
     description:
-      'Streaming-style platform to watch my courses in the right study order, with per-lesson progress, video resume and search. Runs locally or in the cloud for free.',
+      'Streaming-style site I built to watch the courses I downloaded in the right study order. A Python script builds the catalog from the folders and sorts lessons by download date, since the video names have no reliable numbering. The player resumes where you stopped and moves on to the next lesson by itself. In the cloud, the site and login run on Cloudflare (Workers + D1) and the 1,400 lessons sit in a private Hugging Face dataset, all on free plans.',
   },
   'Vila da Maturidade': {
     description:
-      'Website for a senior living residence with an admin panel to change the seasonal theme, notices, texts and contacts without touching code, with real-time updates.',
+      'Website for Residencial Vila da Maturidade, a long-term care home for seniors in Lauro de Freitas, Brazil. Its admin panel changes the seasonal theme (Christmas, June festival, Pink October) and edits notices, texts, services and contacts without touching code, and visitors see the change right away through Supabase. The site also has the Care Guide, a wiki for families with search and references to the Brazilian health agency rules for senior care homes.',
   },
   'CRUD PHP': {
     description:
