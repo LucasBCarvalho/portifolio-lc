@@ -20,7 +20,7 @@ const PROFILE_EN: Profile = {
   headline: 'Angular · PHP · MySQL · Software Architecture · AI Automation',
   location: 'Lauro de Freitas - BA, Brazil',
   about: [
-    "I'm a full-stack developer with a Bachelor's degree in Computer Science and a postgraduate degree in Software Architecture. I'm currently pursuing a postgraduate degree in Artificial Intelligence and Data Science.",
+    "I'm a full-stack developer with a Bachelor's degree in Computer Science and postgraduate degrees in Software Architecture and in Artificial Intelligence and Data Science.",
     "On the back end, I work with PHP 8 and MySQL, developing and maintaining web systems. I led the migration of a WMS to PHP 8 and its containerization with Docker, and built integration APIs and electronic invoice (NF-e) issuance with SEFAZ, Brazil's tax authority. On the front end, I build interfaces with Angular, TypeScript and PrimeNG, and I'm currently leading the migration of an application from Angular 14.2 to 20.3.",
     'I focus on AI applied to real systems: I built and shipped to production a RAG- and MCP-based chatbot for the WMS, integrated with Gemini, OpenAI and Ollama. I enjoy solving problems with clean code, solid architecture and automation.',
   ],
@@ -90,8 +90,8 @@ const EDUCATION_EN: Education[] = [
   {
     institution: 'Unime - Lauro de Freitas Campus',
     course: 'Postgraduate Degree in Artificial Intelligence and Data Science',
-    period: 'Expected: 11/2026',
-    status: 'em-andamento',
+    period: 'Completed 11/2026',
+    status: 'concluido',
   },
   {
     institution: 'Unime - Lauro de Freitas Campus',

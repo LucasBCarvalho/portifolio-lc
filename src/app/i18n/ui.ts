@@ -86,7 +86,7 @@ const PT = {
     eyebrow: '// formação',
     title: 'Educação contínua',
     subtitle:
-      'Graduação em Computação, especialização em Arquitetura de Software e pós em IA em andamento.',
+      'Graduação em Computação, especialização em Arquitetura de Software e pós em IA e Data Science.',
     ongoing: 'Em andamento',
     done: 'Concluído',
     courses: 'Cursos e comunidade',
@@ -205,7 +205,7 @@ const EN: UiStrings = {
     eyebrow: '// education',
     title: 'Continuous learning',
     subtitle:
-      "Bachelor's in Computer Science, a postgraduate degree in Software Architecture and an AI postgraduate degree in progress.",
+      "Bachelor's in Computer Science, and postgraduate degrees in Software Architecture and in AI and Data Science.",
     ongoing: 'In progress',
     done: 'Completed',
     courses: 'Courses & community',

@@ -23,7 +23,7 @@ export const PROFILE: Profile = {
   linkedin: 'https://www.linkedin.com/in/lucas-carvalho-95207732b',
   avatar: 'https://avatars.githubusercontent.com/u/105558309?v=4',
   about: [
-    'Sou desenvolvedor full stack, formado em Ciência da Computação e pós-graduado em Arquitetura de Software. Atualmente, curso pós-graduação em Inteligência Artificial e Data Science.',
+    'Sou desenvolvedor full stack, formado em Ciência da Computação e pós-graduado em Arquitetura de Software e em Inteligência Artificial e Data Science.',
     'No back-end, trabalho com PHP 8 e MySQL no desenvolvimento e na manutenção de sistemas web. Conduzi a migração de um WMS para o PHP 8 e sua conteinerização com Docker, além de desenvolver APIs de integração e a emissão de NF-e junto à SEFAZ. No front-end, construo interfaces com Angular, TypeScript e PrimeNG, e atualmente conduzo a migração de uma aplicação do Angular 14.2 para o 20.3.',
     'Tenho foco em IA aplicada a sistemas reais: desenvolvi e coloquei em produção um chatbot para o WMS baseado em RAG e MCP, integrado ao Gemini, à OpenAI e ao Ollama. Gosto de resolver problemas com código limpo, boa arquitetura e automação.',
   ],
@@ -93,8 +93,8 @@ export const EDUCATION: Education[] = [
   {
     institution: 'Unime - Campus Lauro de Freitas',
     course: 'Pós-graduação em Inteligência Artificial e Data Science',
-    period: 'Previsão: 11/2026',
-    status: 'em-andamento',
+    period: 'Concluído em 11/2026',
+    status: 'concluido',
   },
   {
     institution: 'Unime - Campus Lauro de Freitas',
