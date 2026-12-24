@@ -123,7 +123,21 @@
           </header>
 
           <h3>{{ project.title }}</h3>
-          <p>{{ project.description }}</p>
+          @let open = expanded().has(project.title);
+          <div class="desc">
+            <p [class.clamped]="!open" [attr.id]="'desc-' + $index">{{ project.description }}</p>
+            @if (project.description.length > 140) {
+              <button
+                type="button"
+                class="read-more"
+                [attr.aria-expanded]="open"
+                [attr.aria-controls]="'desc-' + $index"
+                (click)="toggle(project.title)"
+              >
+                {{ open ? t.readLess : t.readMore }}
+              </button>
+            }
+          </div>
 
           <footer class="chip-list">
             @for (tech of project.stack; track tech) {

@@ -35,6 +35,16 @@ export class Projects {
 
   protected readonly filter = signal<Filter>('todos');
   protected readonly showAll = signal(false);
+  /** Projetos com a descrição aberta (as longas mostram só 3 linhas com "..."). */
+  protected readonly expanded = signal<ReadonlySet<string>>(new Set());
+
+  protected toggle(title: string): void {
+    this.expanded.update((set) => {
+      const next = new Set(set);
+      if (!next.delete(title)) next.add(title);
+      return next;
+    });
+  }
 
   private readonly filtered = computed(() => {
     const f = this.filter();
