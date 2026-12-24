@@ -12,7 +12,7 @@ import { Injectable, signal } from '@angular/core';
 @Injectable({ providedIn: 'root' })
 export class MusicService {
   private static readonly SRC = 'music/atlas-china.mp3';
-  private static readonly VOLUME = 0.35;
+  private static readonly VOLUME = 0.07;
 
   private audio?: HTMLAudioElement;
   private fade?: ReturnType<typeof setInterval>;
@@ -50,7 +50,7 @@ export class MusicService {
     if (!audio) return;
     clearInterval(this.fade);
     this.fade = setInterval(() => {
-      const step = 0.03;
+      const step = 0.01;
       const diff = target - audio.volume;
       if (Math.abs(diff) <= step) {
         audio.volume = target;
