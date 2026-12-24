@@ -61,7 +61,7 @@ import { LanguageService } from '../../services/language.service';
         top: 8px;
         bottom: 8px;
         width: 2px;
-        background: linear-gradient(var(--accent-a), var(--accent-b), transparent);
+        background: linear-gradient(var(--gold), color-mix(in srgb, var(--gold) 40%, transparent), transparent);
       }
 
       > li {
@@ -75,13 +75,14 @@ import { LanguageService } from '../../services/language.service';
       top: 28px;
       width: 16px;
       height: 16px;
-      border-radius: 50%;
+      border-radius: 2px;
+      rotate: 45deg;
       background: var(--bg);
-      border: 3px solid var(--accent-b);
+      border: 2px solid var(--gold);
 
       &.current {
-        border-color: var(--accent-a);
-        box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent-a) 20%, transparent);
+        background: var(--gold);
+        box-shadow: 0 0 0 5px color-mix(in srgb, var(--gold) 20%, transparent);
       }
     }
 
@@ -120,8 +121,8 @@ import { LanguageService } from '../../services/language.service';
       font-family: var(--font-mono);
       font-size: 0.8rem;
       padding: 4px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
+      border-radius: 4px;
+      border: 1px solid color-mix(in srgb, var(--gold) 35%, var(--border));
       color: var(--text-muted);
       white-space: nowrap;
 

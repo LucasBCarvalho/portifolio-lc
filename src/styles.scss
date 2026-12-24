@@ -155,6 +155,13 @@ img {
     text-transform: uppercase;
     color: var(--gold);
     letter-spacing: 0.2em;
+
+    &::before {
+      content: '◆ ';
+      font-size: 0.6em;
+      vertical-align: 0.25em;
+      letter-spacing: 0.4em;
+    }
   }
 
   h2 {
@@ -189,6 +196,7 @@ img {
 }
 
 .card {
+  position: relative;
   background: var(--bg-card);
   border: 1px solid color-mix(in srgb, var(--gold) 28%, var(--border));
   border-radius: var(--radius);
@@ -199,45 +207,123 @@ img {
     box-shadow 0.25s;
 }
 
+/* cantoneiras douradas nos quatro cantos, como num livro antigo */
+.card::after {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  z-index: 2;
+  pointer-events: none;
+  border-radius: calc(var(--radius) - 5px);
+  --c: color-mix(in srgb, var(--gold) 55%, transparent);
+  --l: 18px;
+  background:
+    linear-gradient(var(--c), var(--c)) top left / var(--l) 1px,
+    linear-gradient(var(--c), var(--c)) top left / 1px var(--l),
+    linear-gradient(var(--c), var(--c)) top right / var(--l) 1px,
+    linear-gradient(var(--c), var(--c)) top right / 1px var(--l),
+    linear-gradient(var(--c), var(--c)) bottom left / var(--l) 1px,
+    linear-gradient(var(--c), var(--c)) bottom left / 1px var(--l),
+    linear-gradient(var(--c), var(--c)) bottom right / var(--l) 1px,
+    linear-gradient(var(--c), var(--c)) bottom right / 1px var(--l);
+  background-repeat: no-repeat;
+}
+
+/* divisória ornamental no topo de cada seção */
+.section {
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    translate: -50% -50%;
+    width: min(520px, 80%);
+    height: 22px;
+    background: var(--gold);
+    opacity: 0.55;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 22'%3E%3Cpath d='M0 11h220M300 11h220' stroke='%23000' stroke-width='1'/%3E%3Cpath d='M260 1l10 10-10 10-10-10z' fill='none' stroke='%23000' stroke-width='1.4'/%3E%3Cpath d='M260 6l5 5-5 5-5-5z'/%3E%3Cpath d='M232 11l6-6 6 6-6 6zM276 11l6-6 6 6-6 6z'/%3E%3Ccircle cx='214' cy='11' r='2'/%3E%3Ccircle cx='306' cy='11' r='2'/%3E%3C/svg%3E")
+      no-repeat center / contain;
+  }
+}
+
+/* barra de rolagem dourada */
+html {
+  scrollbar-color: color-mix(in srgb, var(--gold) 55%, transparent) transparent;
+}
+
 /* ===== Buttons ===== */
+/* Formato de estandarte: pontas chanfradas, moldura dourada e letras de inscrição */
 .btn {
+  --cut: 12px;
+  --shape: polygon(
+    var(--cut) 0,
+    calc(100% - var(--cut)) 0,
+    100% 50%,
+    calc(100% - var(--cut)) 100%,
+    var(--cut) 100%,
+    0 50%
+  );
+  --frame: var(--gold);
+  --fill: var(--bg-elevated);
+  position: relative;
+  isolation: isolate;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 12px 22px;
-  border-radius: 8px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  font-size: 0.95rem;
-  border: 1px solid transparent;
+  padding: 13px 30px;
+  border: 0;
+  clip-path: var(--shape);
+  background: var(--frame);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.88rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   cursor: pointer;
-  font-family: inherit;
   transition:
     transform 0.2s,
-    box-shadow 0.2s,
-    background-color 0.2s,
-    border-color 0.2s;
+    filter 0.2s;
+
+  /* miolo do botão, 1.5px menor que a moldura */
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 1.5px;
+    z-index: -1;
+    clip-path: var(--shape);
+    background: var(--fill);
+  }
+
+  /* filete interno, como entalhe */
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 5px 14px;
+    z-index: -1;
+    border-top: 1px solid color-mix(in srgb, var(--gold) 35%, transparent);
+    border-bottom: 1px solid color-mix(in srgb, var(--gold) 35%, transparent);
+    pointer-events: none;
+  }
 
   &:hover {
     transform: translateY(-2px);
+    filter: brightness(1.12);
   }
 
   &-primary {
-    background: var(--gradient) padding-box;
-    border-color: color-mix(in srgb, var(--gold) 65%, transparent);
+    --fill: linear-gradient(180deg, color-mix(in srgb, var(--accent-a) 85%, #fff 15%), var(--accent-b) 55%, color-mix(in srgb, var(--accent-b) 70%, #000));
     color: #fff;
-    box-shadow:
-      0 8px 24px -8px var(--accent-a),
-      inset 0 1px 0 rgb(255 255 255 / 0.2);
+    text-shadow: 0 1px 1px rgb(0 0 0 / 0.35);
   }
 
   &-ghost {
-    border-color: color-mix(in srgb, var(--gold) 40%, var(--border));
-    background: var(--bg-elevated);
+    --frame: color-mix(in srgb, var(--gold) 70%, transparent);
     color: var(--text);
 
     &:hover {
-      border-color: var(--gold);
+      --frame: var(--gold);
     }
   }
 }
@@ -248,10 +334,10 @@ img {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   padding: 4px 10px;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--accent-b) 12%, transparent);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--gold) 9%, transparent);
   color: var(--text);
-  border: 1px solid color-mix(in srgb, var(--accent-b) 25%, transparent);
+  border: 1px solid color-mix(in srgb, var(--gold) 30%, transparent);
   white-space: nowrap;
 }
 

@@ -13,7 +13,7 @@
   &.open {
     background: color-mix(in srgb, var(--bg) 80%, transparent);
     backdrop-filter: blur(12px);
-    border-bottom-color: var(--border);
+    border-bottom-color: color-mix(in srgb, var(--gold) 35%, var(--border));
   }
 }
 

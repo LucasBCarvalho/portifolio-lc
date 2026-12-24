@@ -42,24 +42,24 @@ const PT = {
     scroll: 'Rolar para a seção Sobre',
   },
   about: {
-    eyebrow: '// sobre mim',
+    eyebrow: 'sobre mim',
     title: 'Do banco de dados à interface,',
     titleHighlight: 'com IA no meio',
   },
   skills: {
-    eyebrow: '// stack',
+    eyebrow: 'stack',
     title: 'Tecnologias que uso no dia a dia',
     subtitle:
       'Fullstack com base sólida em Angular e PHP, complementada por IA, dados e infraestrutura.',
   },
   experience: {
-    eyebrow: '// trajetória',
+    eyebrow: 'trajetória',
     title: 'Experiência profissional',
     subtitle:
       'De estagiário a desenvolvedor colocando IA em produção e modernizando front-ends Angular.',
   },
   projects: {
-    eyebrow: '// projetos',
+    eyebrow: 'projetos',
     title: 'O que eu já construí',
     subtitle: 'Projetos profissionais e pessoais/acadêmicos disponíveis no GitHub.',
     filterLabel: 'Filtrar projetos',
@@ -88,7 +88,7 @@ const PT = {
     updated: 'atualizado',
   },
   education: {
-    eyebrow: '// formação',
+    eyebrow: 'formação',
     title: 'Educação contínua',
     subtitle:
       'Graduação em Computação, especialização em Arquitetura de Software e pós em IA e Data Science.',
@@ -97,7 +97,7 @@ const PT = {
     courses: 'Cursos e comunidade',
   },
   contact: {
-    eyebrow: '// contato',
+    eyebrow: 'contato',
     title: 'Vamos',
     titleHighlight: 'conversar?',
     subtitle:
@@ -166,24 +166,24 @@ const EN: UiStrings = {
     scroll: 'Scroll to the About section',
   },
   about: {
-    eyebrow: '// about me',
+    eyebrow: 'about me',
     title: 'From database to interface,',
     titleHighlight: 'with AI in between',
   },
   skills: {
-    eyebrow: '// stack',
+    eyebrow: 'stack',
     title: 'Technologies I use every day',
     subtitle:
       'Fullstack with a solid Angular and PHP foundation, complemented by AI, data and infrastructure.',
   },
   experience: {
-    eyebrow: '// experience',
+    eyebrow: 'experience',
     title: 'Work experience',
     subtitle:
       'From intern to developer shipping AI to production and modernizing Angular front ends.',
   },
   projects: {
-    eyebrow: '// projects',
+    eyebrow: 'projects',
     title: "What I've built",
     subtitle: 'Professional and personal/academic projects available on GitHub.',
     filterLabel: 'Filter projects',
@@ -212,7 +212,7 @@ const EN: UiStrings = {
     updated: 'updated',
   },
   education: {
-    eyebrow: '// education',
+    eyebrow: 'education',
     title: 'Continuous learning',
     subtitle:
       "Bachelor's in Computer Science, and postgraduate degrees in Software Architecture and in AI and Data Science.",
@@ -221,7 +221,7 @@ const EN: UiStrings = {
     courses: 'Courses & community',
   },
   contact: {
-    eyebrow: '// contact',
+    eyebrow: 'contact',
     title: "Let's",
     titleHighlight: 'talk?',
     subtitle:

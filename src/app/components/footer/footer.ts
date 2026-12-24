@@ -14,8 +14,24 @@ import { LanguageService } from '../../services/language.service';
   `,
   styles: `
     footer {
-      border-top: 1px solid var(--border);
-      padding-block: 28px;
+      position: relative;
+      border-top: 1px solid color-mix(in srgb, var(--gold) 30%, var(--border));
+      padding-block: 40px 28px;
+
+      /* pequeno dragão dourado no meio do filete */
+      &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 50%;
+        translate: -50% -50%;
+        width: 34px;
+        height: 48px;
+        padding: 0 10px;
+        background: var(--gold);
+        mask: url('/hero/dragon.webp') no-repeat center / contain;
+        opacity: 0.9;
+      }
       font-size: 0.88rem;
       color: var(--text-muted);
     }
