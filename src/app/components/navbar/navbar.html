@@ -16,6 +16,31 @@
     <div class="actions">
       <button
         type="button"
+        class="icon-btn music-btn"
+        [class.playing]="music.playing()"
+        (click)="music.toggle()"
+        [attr.aria-pressed]="music.playing()"
+        [attr.aria-label]="music.playing() ? ui.musicOff : ui.musicOn"
+        [title]="music.playing() ? ui.musicOff : ui.musicOn"
+      >
+        @if (music.playing()) {
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        } @else {
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm11-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
+            />
+          </svg>
+        }
+      </button>
+
+      <button
+        type="button"
         class="icon-btn lang-btn"
         (click)="i18n.toggle()"
         [attr.aria-label]="ui.switchLang"

@@ -1,5 +1,6 @@
 import { Component, inject, signal } from '@angular/core';
 import { LanguageService } from '../../services/language.service';
+import { MusicService } from '../../services/music.service';
 import { ThemeService } from '../../services/theme.service';
 
 const SECTION_IDS = ['sobre', 'skills', 'experiencia', 'projetos', 'formacao', 'contato'] as const;
@@ -14,6 +15,7 @@ const SECTION_IDS = ['sobre', 'skills', 'experiencia', 'projetos', 'formacao', '
 })
 export class Navbar {
   protected readonly theme = inject(ThemeService);
+  protected readonly music = inject(MusicService);
 
   protected readonly i18n = inject(LanguageService);
   protected readonly sections = SECTION_IDS;
