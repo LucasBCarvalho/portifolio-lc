@@ -1,8 +1,10 @@
 import { Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { LanguageService } from '../../services/language.service';
+import { HeroScene } from '../hero-scene/hero-scene';
 
 @Component({
   selector: 'app-hero',
+  imports: [HeroScene],
   templateUrl: './hero.html',
   styleUrl: './hero.scss',
 })
