@@ -171,6 +171,36 @@ export const SKILL_GROUPS: SkillGroup[] = [
 
 export const PROJECTS: Project[] = [
   {
+    title: 'Awaken',
+    description:
+      'App mobile de hábitos e missões com progressão de RPG: XP, níveis, atributos, itens, baús e conquistas. Offline-first, com todo o progresso salvo no aparelho.',
+    stack: ['Angular 21', 'Ionic', 'Capacitor', 'TypeScript', 'Signals'],
+    categories: ['angular'],
+    repo: `${GH}/awaken`,
+    featured: true,
+    media: { src: 'projects/awaken.webp' },
+  },
+  {
+    title: 'DevFlix',
+    description:
+      'Plataforma no estilo streaming para assistir aos meus cursos na ordem certa de estudo, com progresso por aula, retomada do vídeo e busca. Roda local ou na nuvem, de graça.',
+    stack: ['Angular 21', 'Node.js', 'Cloudflare Workers', 'D1', 'Python'],
+    categories: ['angular'],
+    featured: true,
+    private: true,
+    media: { src: 'projects/devflix.webp' },
+  },
+  {
+    title: 'Vila da Maturidade',
+    description:
+      'Site de um residencial para idosos com painel administrativo para trocar tema sazonal, avisos, textos e contatos sem mexer no código, com atualização em tempo real.',
+    stack: ['Angular 22', 'Angular Material', 'Tailwind', 'Supabase'],
+    categories: ['angular'],
+    featured: true,
+    private: true,
+    media: { src: 'projects/villa-maturidade.webp' },
+  },
+  {
     title: 'Chatbot WMS com RAG + MCP',
     description:
       'Assistente inteligente em produção para o WMS da Giusoft. Usa RAG para responder sobre a documentação e MCP (FastMCP) para executar consultas reais no sistema, com suporte a múltiplos provedores de LLM.',

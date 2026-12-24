@@ -213,6 +213,18 @@ const PROJECT_TRANSLATIONS: Record<string, Partial<Project>> = {
     description:
       'To-do list app built with Angular and Bootstrap, consuming a custom API for CRUD operations.',
   },
+  Awaken: {
+    description:
+      'Mobile habit and quest app with RPG progression: XP, levels, attributes, items, chests and achievements. Offline-first, with all progress saved on the device.',
+  },
+  DevFlix: {
+    description:
+      'Streaming-style platform to watch my courses in the right study order, with per-lesson progress, video resume and search. Runs locally or in the cloud for free.',
+  },
+  'Vila da Maturidade': {
+    description:
+      'Website for a senior living residence with an admin panel to change the seasonal theme, notices, texts and contacts without touching code, with real-time updates.',
+  },
   'CRUD PHP': {
     description:
       'Full CRUD application with PHP and MySQL showcasing server-side data handling and business logic.',
