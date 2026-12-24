@@ -159,6 +159,9 @@ h1 {
   padding: 64px 0 8px;
   box-shadow: var(--shadow);
   overflow: hidden;
+  /* levemente transparente: o dragão de fundo aparece de leve sem atrapalhar a leitura */
+  background: color-mix(in srgb, var(--bg-card) 82%, transparent);
+  backdrop-filter: blur(5px);
 
   pre {
     margin: 0;
